@@ -1,9 +1,10 @@
 # Using ePubChef
 <h3>Initial Setup</h3>
+To create a book titled: "My Book":
 <ul>
-<li>Copy the demo_recipe.yaml file and name it mybook_recipe.yaml. Edit the recipe as much as you need to to get started. This will typically be the title and chapters section. Sections can be updated and added as you go.</li>
-<li>Start with just one or two chapters as your high level outline. Ensure the filename field is set to "mybook" (without quotes).</li>
-<li>In your ePubChef folder create a new folder "mybook_raw" and create at least one empty file for each chapter in the recipe. File names must begin with an underscore followed by the code of the chapter they are to be in.</li>
+<li>Copy the demo_recipe.yaml file and name it mybook_recipe.yaml. Edit the recipe as much as you need to to get started. This will typically be the title and chapters section. Sections can be updated and added as you go. Ensure the filename field is set to "mybook" (without quotes).</li>
+<li>Start with just one or two chapters as your high level outline.</li>
+
 <li>You may make as many sections or scenes as files in the chapter as you wish. Give the files names which help you remember what is in them. This is like an outline. Ensure the filenames within a chapter are numbered in the order they are to appear in the book.</li>
 </ul>
 
