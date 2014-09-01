@@ -1,4 +1,4 @@
-# Installation
+# EPubChef Installation
 
 * Install <a href="https://www.python.org/">Python 3</a> on your computer
 * Set the path to python in your system's environment variables, test by typing "python" from a command line
@@ -7,7 +7,7 @@
 
 ***
 
-# Optional tools you may want
+# Other Useful Tools - Optional
 * Redium Chrome Browser plugin to read EPUB files
 * A powerful text editor such as Notepad++ (Windows)
 * Kindle previewer or Kindlegen
