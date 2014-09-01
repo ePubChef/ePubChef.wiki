@@ -12,4 +12,5 @@
 * A powerful text editor such as Notepad++ (Windows)
 * Kindle previewer or Kindlegen
 * Epubcheck from https://github.com/idpf/epubcheck
+* Dropbox
 
