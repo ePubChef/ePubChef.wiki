@@ -2,11 +2,14 @@
 <h3>Initial Setup</h3>
 To create a book titled: "My Book":
 <ul>
-<li>Copy the demo_recipe.yaml file and name it mybook_recipe.yaml. Edit the recipe as much as you need to to get started. This will typically be the title and chapters section. Sections can be updated and added as you go. Ensure the filename field is set to "mybook" (without quotes).</li>
+<li>Copy the demo_recipe.yaml file and name it mybook_recipe.yaml. Edit the recipe only as much as you need to to get started. This will typically be the title, author and chapters section. Other details can be updated and added as you go.</li>
 <li>Start with just one or two chapters as your high level outline.</li>
-
-<li>You may make as many sections or scenes as files in the chapter as you wish. Give the files names which help you remember what is in them. This is like an outline. Ensure the filenames within a chapter are numbered in the order they are to appear in the book.</li>
+<li>Open a command prompt and move to the directory containing ePubChef files</li>
+<li>type: <em>python cook.py mybook</em> (enter)</li>
 </ul>
+Your (empty) eBook will be generated.
+
+Add words by populating the files in the newly created mybook_raw folder. Give the scenes (.txt) files sensible names to help you. Chapters are identified by the first  
 
 Example file names (first digits are the chapter, second set are scene number):
 _001_0010_Introduction.txt
