@@ -29,4 +29,5 @@ similar.
 <h3>Kindle (.mobi), and PDF versions</h3>
 The Calibre software can migrate an EPUB file to Kindle, PDF, or other formats. Kindle can also be produced more directly with Kindlegen or the Kindle Previewer available free Amazon.
 
- 
+ <h3>Creating your own style</h3>
+The ePubChef templates as well as the CSS files can be freely modified and saved with your book. Multiple books can be created with one copy of the ePubChef files. These will all take the same style choices. Alternatively, each book can have its own set of ePubChef files and be indiependent.
