@@ -20,18 +20,13 @@ _002_0020_joe_and_sally_eat_pizza.txt
 Repeat <em>python cook.py mybook as often as you wish. The generated book "mybook.epub" is in your ePubChef root folder. The book can be read by any EPUB reader such as Readium or Caliber. Unzipped epub files are in mybook/OEPBS/contents should you wish to examine them.
 
 <h3>Images and front/back matter</h3>
+The front and back matter sections of the recipe can be altered as you wish. Change the order or sections, add or delete them. Adding a new section will cause the creation of a .txt file in the mybook_raw folder. If you add a new type of page which does not have a template (templates folder) you must copy and existing, simlar template, rename it and modify it as you wish.
 
-
-<h3>First EPUB Generation</h3>
-
-
+<h3>EPUB Validation</h3>
 To validate the EPUB and zip it use a tool such as Pagina (Windows) or
-similar.  Amazon Kindle requires a further transformation called Kindlegen which
-can be done with the Kindle Previewer or directly.
+similar.  
 
-<h3>Example Recipe</h3>
-<h4>Part 1 - meta-data</h4>
-<p><img src="../images/recipe1.jpg" width="300" alt="recipe example 1" /></p>
+<h3>Kindle (.mobi), and PDF versions</h3>
+The Calibre software can migrate an EPUB file to Kindle, PDF, or other formats. Kindle can also be produced more directly with Kindlegen or the Kindle Previewer available free Amazon.
 
-<h4>Part 2 - Content</h4>
-<p><img src="../images/recipe2.jpg" width="300" alt="recipe example 1" /></p>
+ 
