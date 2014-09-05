@@ -6,7 +6,7 @@ To create a book titled: "My Book":
 <ul>
 <li>Open a command prompt and move to the directory containing ePubChef files and type: <em>python cook.py mybook</em>, hit enter.</li>
 </ul>
-Your (empty) eBook will be generated.
+Your (empty) eBook will be generated. Open it with a EPUB reader from mybook.epub in the ePubChef root directory.
 
 <ul>
 <li>open mybook_recipe.yaml. As a minimum, edit the title, author and chapters section. Other details can be updated and added as you go.</li>
