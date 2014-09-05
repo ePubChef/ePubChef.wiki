@@ -3,7 +3,8 @@
 * Install <a href="https://www.python.org/">Python 3</a> on your computer
 * Set the path to python in your system's environment variables, test by typing "python" from a command line
 * from a command line enter: "pip install pystache" and "pip install pyyaml"
-* Get a copy of the ePubChef files from Github.com
+* Get a copy of the ePubChef files from [ePubChef source files](https://github.com/johnecobo/ePubChef) using the button "Download Zip"
+* extract the zip into a convienient place on your PC, perhaps in a dropbox folder for automatic backups.
 
 ***
 
