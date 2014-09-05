@@ -24,8 +24,8 @@ Repeat <em>python cook.py mybook as often as you wish. The generated book "myboo
 The front and back matter sections of the recipe can be altered as you wish. Change the order or sections, add or delete them. Adding a new section will cause the creation of a .txt file in the mybook_raw folder. If you add a new type of page which does not have a template (templates folder) you must copy and existing, simlar template, rename it and modify it as you wish.
 
 <h3>EPUB Validation</h3>
-To validate the EPUB and zip it use a tool such as Pagina (Windows) or
-similar.  
+To validate the EPUB and zip it use a tool such as Pagina (Windows) or similar. 
+You can also install the epubcheck tool in the directory above ePubChef and have it automatically triggered by added a "validate" argument, eg. python cook.py demo validate.
 
 <h3>Kindle (.mobi), and PDF versions</h3>
 The Calibre software can migrate an EPUB file to Kindle, PDF, or other formats. Kindle can also be produced more directly with Kindlegen or the Kindle Previewer available free Amazon.
