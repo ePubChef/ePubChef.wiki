@@ -1,6 +1,10 @@
 # EPubChef USP
 **What makes ePubChef truly new and different?**
 
+EPubChef is based on a new way of describing how an eBook should be presented. The description is machine readable, human writable, and enourmously flexible. This combination allows for 
+
+A recipe injecting onto templates - 
+
 ## Challenge One - the Book Signing
 The author has done a reading in a bookshop and is now signing and selling books. Many purchasers prefer to read on their eReaders, but want a personal message in their book from the author.
 
