@@ -1,7 +1,7 @@
 # EPubChef USP
 **What makes ePubChef truly new and different?**
 
-EPubChef uses on a new method of describing eBook conversion to EPUB. The description is machine readable, human writable, and tremendously flexible. This combination allows for EPUBs to be created easily by authors and those that support them, but also, crucially, at a later stage in the eBook lifecycle. 
+EPubChef uses on a new method of describing eBook conversion to EPUB. The description is machine readable, human writeable, and tremendously flexible and powerful. This combination allows for EPUBs to be created easily by authors and those that support them, but also, crucially, at a later stage in the eBook lifecycle. 
 
 The description of the book consists of three parts: A RECIPE injecting text into TEMPLATES and the TEXT OF THE BOOK itself. The RECIPE and TEMPLATES are personalized for a given eBook by the author or the distributor. The recipe can be altered on the fly for book sale if desired, adding purchaser/reader specific items into the eBook. 
 
