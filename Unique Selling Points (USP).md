@@ -1,9 +1,11 @@
 # EPubChef USP
 **What makes ePubChef truly new and different?**
 
-EPubChef is based on a new way of describing how an eBook should be presented. The description is machine readable, human writable, and enourmously flexible. This combination allows for 
+EPubChef uses on a new method of describing eBook presentation. The description is machine readable, human writable, and tremendously flexible. This combination allows for EPUBs to be created easily by authors and those that support them, but also, crucially, at a later stage in the eBook lifecycle. 
 
-A recipe injecting onto templates - 
+The description of the book consists of three parts: A RECIPE injecting text into TEMPLATES and the TEXT OF THE BOOK itself. The RECIPE and TEMPLATES are personalized for a given eBook by the author or the distributor. The recipe can be altered on the fly for book sale if desired, adding purchaser/reader specific items into the eBook. 
+
+The recipe contains meta-data (Author, ISBN, etc.) as well as chapter names, front and back matter. The templates define the look of the book, such as the layout for the start of each chapter. The book text is held in future-proof plain text files.
 
 ## Challenge One - the Book Signing
 The author has done a reading in a bookshop and is now signing and selling books. Many purchasers prefer to read on their eReaders, but want a personal message in their book from the author.
