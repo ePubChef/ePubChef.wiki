@@ -14,4 +14,4 @@
 * Kindle previewer or Kindlegen
 * Epubcheck from https://github.com/idpf/epubcheck
 * Dropbox
-
+* If you like using GitHub to manage files and changes, fork the ePubChef project rather than downloading a zip.
