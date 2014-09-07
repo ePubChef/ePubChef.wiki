@@ -32,3 +32,6 @@ The Calibre software can migrate an EPUB file to Kindle, PDF, or other formats. 
 
  <h3>Creating your own style</h3>
 The ePubChef templates as well as the CSS files can be freely modified and saved with your book. Multiple books can be created with one copy of the ePubChef files. These will all take the same style choices. Alternatively, each book can have its own set of ePubChef files and be indiependent.
+
+### FAQ
+* Special characters like umlauts - add these using HTML character codes as per http://webdesign.about.com/library/bl_htmlcodes.htm
