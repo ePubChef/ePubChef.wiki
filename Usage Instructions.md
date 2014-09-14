@@ -35,3 +35,5 @@ The ePubChef templates as well as the CSS files can be freely modified and saved
 
 ### FAQ
 * Special characters like umlauts - Ensure your text editor is set to "encode in utf-8 (without BOM)." Special characters should flow through the system fine. You may also use HTML character codes as per http://webdesign.about.com/library/bl_htmlcodes.htm in your raw text files.
+
+* How do I create an Amazon Kindle book? - There are several tools, all will be based around Amzaon's kindlegen program which you can install on your PC. Also available is an online and free version at http://www.epub2mobi.com/.
