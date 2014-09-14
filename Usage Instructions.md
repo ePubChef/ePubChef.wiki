@@ -32,8 +32,3 @@ The Calibre software can migrate an EPUB file to Kindle, PDF, or other formats. 
 
  <h3>Creating your own style</h3>
 The ePubChef templates as well as the CSS files can be freely modified and saved with your book. Multiple books can be created with one copy of the ePubChef files. These will all take the same style choices. Alternatively, each book can have its own set of ePubChef files and be indiependent.
-
-### FAQ
-* Special characters like umlauts - Ensure your text editor is set to "encode in utf-8 (without BOM)." Special characters should flow through the system fine. You may also use HTML character codes as per http://webdesign.about.com/library/bl_htmlcodes.htm in your raw text files.
-
-* How do I create an Amazon Kindle book? - There are several tools, all will be based around Amzaon's kindlegen program which you can install on your PC. Also available is an online and free version at http://www.epub2mobi.com/.
