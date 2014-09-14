@@ -1,22 +1,23 @@
 # Using ePubChef
 <h3>Initial Setup</h3>
-First, see the "Installation" page if you havn't already.
+First, see the [Installation] page if you haven't already.
 
 To create a book titled: "My Book":
 <ul>
 <li>Open a command prompt and move to the directory containing ePubChef files and type: <em>python cook.py mybook</em>, hit enter.</li>
 </ul>
-Your (empty) eBook will be generated. Open it with a EPUB reader from mybook.epub in the ePubChef root directory.
+Your empty eBook has now been generated into the "epubs" directory. Open it with an EPUB reader of your choice.
 
-<ul>
-<li>open mybook_recipe.yaml. As a minimum, edit the title, author and chapters section. Other details can be updated and added as you go.</li>
-<li>Start with just one or two chapters as your high level outline.</li>
-<li>Add words by populating the files in the newly created mybook_raw folder. Give the scenes (.txt) files sensible names to help you. Chapters are identified by the first three digits, scenes within chapters by the next 4 digits.</li>
-</ul>
+Now personalize the book and add text.
+
+* open mybook_recipe.yaml. As a minimum, edit the title, author and chapters section. Other details can be updated and added as you go.
+* Start with just one or two chapters as your high-level outline.
+* Add textby populating the files in the newly created "mybook_raw" folder. Give the scenes (.txt) files sensible names to help you. Chapters are identified by the first three digits, scenes within chapters by the next 4 digits.
+
 Example file names (first digits are the chapter, second set are scene number):
-_001_0010_Introduction.txt
-_002_0010_joe_meets_sally.txt
-_002_0020_joe_and_sally_eat_pizza.txt
+_010_0010_Introduction.txt
+_020_0010_joe_meets_sally.txt
+_020_0020_joe_and_sally_eat_pizza.txt
 
 Repeat <em>python cook.py mybook as often as you wish. The generated book "mybook.epub" is in your ePubChef root folder. The book can be read by any EPUB reader such as Readium or Caliber. Unzipped epub files are in mybook/OEPBS/contents should you wish to examine them.
 
