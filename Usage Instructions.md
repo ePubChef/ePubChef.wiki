@@ -1,16 +1,17 @@
 # Using ePubChef
-<h3>Initial Setup</h3>
-First, see the [Installation] page if you haven't already.
 
+First, see the [Installation](Installation) page if you haven't already.
+
+## Creating an eBook Shell
 To create a book titled: "My Book":
-<ul>
-<li>Open a command prompt and move to the directory containing ePubChef files and type: <em>python cook.py mybook</em>, hit enter.</li>
-</ul>
+
+* Open a command prompt and move to the directory containing ePubChef files and type: _python cook.py mybook_, hit enter.
+
 Your empty eBook has now been generated into the "epubs" directory. Open it with an EPUB reader of your choice.
 
-Now personalize the book and add text.
+## Personalize the book and add text
 
-* open mybook_recipe.yaml. As a minimum, edit the title, author and chapters section. Other details can be updated and added as you go.
+* open _mybook_recipe.yaml_ from folder _mybook_raw_. As a minimum, edit the title, author and chapters section. Other details can be updated and added as you go.
 * Start with just one or two chapters as your high-level outline.
 * Add textby populating the files in the newly created "mybook_raw" folder. Give the scenes (.txt) files sensible names to help you. Chapters are identified by the first three digits, scenes within chapters by the next 4 digits.
 
