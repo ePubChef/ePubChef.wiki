@@ -31,7 +31,7 @@ The front and back matter sections of the recipe can be altered as you wish. Cha
 
 ## EPUB Validation
 To validate the EPUB and zip it use a tool such as Pagina (Windows) or similar. 
-You can also install the epubcheck tool in the directory above ePubChef and have it automatically triggered by added a "validate" argument, eg. python cook.py demo validate.
+You can also install the epubcheck tool in the directory above ePubChef and have it automatically triggered by added a "validate" argument, eg. _python cook.py demo validate_.
 
 ## Kindle (.mobi), and PDF versions
 The Calibre software can migrate an EPUB file to Kindle, PDF, or other formats. Kindle can also be produced more directly with kindlegen or the Kindle Previewer available free Amazon.
