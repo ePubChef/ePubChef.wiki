@@ -1,4 +1,4 @@
 * [Home](Home)
-afddsafsad
-fsadfsad
-sfdsafds
+* [Features](Features)
+* [Installation](Installation)
+* [Compatibility](Compatibility)
