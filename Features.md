@@ -1,3 +1,8 @@
 # Features
 
-generate personalised ads into magazines and books..?﻿
+* repeatable eBook generation
+* automatically beautiful eBooks: drop-caps, multi-level table of contents, conversion of special characters, more
+* future-proof: your book is not in someone else's software
+* pasionate about configuration: want table of contents at the back instead of the front - no problem, begin each chapter with an image and a quote - no problem, two dedications pages - no problem.
+
+ePubChef makes the easy bits easy and the hard bits possible (and pretty simple).
