@@ -1,6 +1,4 @@
 # Templates in ePubChef
-[Mustache Templates](http://mustache.github.io/) are used. The reason for this choice are:
-* Multi-language and mult-platform implementations extist - lot of people use them
-* Logic-less, so forcing the hard work to be done before getting to the templates. This should keep the templating fairly simple.
+[Mustache Templates](http://mustache.github.io/) are used. The ePubChef recipe is passed into each template and so any of that data can be used.
 
-At present I am slightly of two minds about Mustache. Migrating to a different template engine is a possibility I would entertain, but not lightly.
+New templates can be created. So long as they are called from the recipe front-matter or back-matter sections they will be executed. The chapter.mustache template is used for the chapters and can be modified to alter the look of each chapter.
