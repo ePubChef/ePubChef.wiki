@@ -14,4 +14,4 @@ Technical
 * [Templates in ePubChef](Templates in ePubChef)
 
 Blog
-* [eBook Compatibility](Compatibility)
+* [eBook Compatibility](eBook Reader Compatibility)
