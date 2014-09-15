@@ -11,14 +11,16 @@ Your empty eBook has now been generated into _epubs/mybook.epub_. Open it with a
 
 ## Personalize the book and add text
 
-* open _mybook_recipe.yaml_ from folder _mybook_raw_. As a minimum, edit the title, author and chapters section. Other details can be updated and added as you go.
+* In a text editor open _mybook_raw/mybook_recipe.yaml_. As a minimum, edit the title, author and chapters section. Other details can be updated and added as you go.
 * Start with just one or two chapters as your high-level outline.
-* Add text by populating the files in the newly created "mybook_raw" folder. Give the scenes (.txt) files sensible names to help you. Chapters are identified by the first three digits, scenes within chapters by the next 4 digits.
+* Add text by populating the files in the newly created "mybook_raw" folder. Give the scenes (.txt) files sensible names to help you remember what is in them. 
 
-Example file names (first digits are the chapter, second set are scene number):
+Example file names (first digits are the chapter, the second set are scene number):
 _010_0010_Introduction.txt
 _020_0010_joe_meets_sally.txt
 _020_0020_joe_and_sally_eat_pizza.txt
+
+By numbering "010", "020",... you to easily add a new chapters such as "015" between them without renumbering.
 
 Repeat <em>python cook.py mybook as often as you wish. The generated book "mybook.epub" is in your ePubChef root folder. The book can be read by any EPUB reader such as Readium or Caliber. Unzipped epub files are in mybook/OEPBS/contents should you wish to examine them.
 
