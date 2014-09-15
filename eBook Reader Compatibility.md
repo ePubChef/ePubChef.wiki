@@ -1,4 +1,4 @@
-# Compatibility
+# eBook Reader Compatibility
 EPUB (2 and 3) are standards. There is a multitude of EPUB readers that have interpreted, ignored, augmented the implementation of standards. Therefore, sadly, one eBook will not look the same in all readers. This is a fact of life and is also true with web standards, although browsers and web standards now are much, much better than a few years ago.
 
 ## What to do about it?
@@ -14,6 +14,5 @@ Item (1) above you obviously fix yourself. Items (2) and (3) are trickier, but w
 Is there a central place for eBook designers to state issues with readers and the EPUB specification. A central issue log would be a good first step to making many eBook creators and readers happier people.
 
 Update: is http://epubtest.com such a list?
-
 
 
