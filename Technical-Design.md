@@ -8,3 +8,5 @@ The ePubChef design is:
 <li>The author creates a "recipe" file with meta-data including: book name, chapter names, ISBN, etc.</li>
 <li>The ePubChef code generates an from the recipe, templates and text files.</li>
 </ol>
+
+The ePubChef code is portable and open source. It can live with the book text and should not be separated from it. Save them together.
