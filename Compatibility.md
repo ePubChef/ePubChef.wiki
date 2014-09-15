@@ -13,6 +13,7 @@ Item (1) above you obviously fix yourself. Items (2) and (3) are trickier, but w
 
 Is there a central place for eBook designers to state issues with readers and the EPUB specification. A central issue log would be a good first step to making many eBook creators and readers happier people.
 
+Update: is http://epubtest.com such a list?
 
 
 
