@@ -6,7 +6,8 @@ EPubChef is a tool for the crafting EPUB files from a format which is easy for p
 GNU Public license. The code is yours to alter as you wish and keep with your book forever. However, a fee is charged for each title made public using ePubChef.
 
 # Project Status (Sept. 2014)
-Private beta trial.
+Private beta trial. Project contributors are very welcome.
+Contact info@epubchef.org
 
 # Web Sites
 [http://epubchef.org](org), [http://epubchef.com](com)
