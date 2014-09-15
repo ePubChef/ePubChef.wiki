@@ -9,4 +9,4 @@ GNU Public license. The code is yours to alter as you wish and keep with your bo
 Private beta trial.
 
 # Web Sites
-[http://epubchef.org](org)
+[http://epubchef.org](org), [http://epubchef.com](com)
