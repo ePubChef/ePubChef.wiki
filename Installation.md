@@ -9,7 +9,7 @@
 ***
 
 # Other Useful Tools - Optional
-* Redium Chrome Browser plugin to read EPUB files
+* Adobe Digital Editions EPUB reader
 * A powerful text editor such as Notepad++ (Windows)
 * Kindle previewer or Kindlegen
 * Epubcheck from https://github.com/idpf/epubcheck
