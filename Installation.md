@@ -23,3 +23,6 @@
 * sudo apt-get install python3-pip
 * sudo pip3 install pystache
 * sudo pip3 install pyyaml
+* (git was already installed)
+* sudo git clone https://github.com/johnecobo/ePubChef.git
+* run with "python3 cook.py demo"
