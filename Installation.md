@@ -15,3 +15,11 @@
 * Epubcheck from https://github.com/idpf/epubcheck
 * Dropbox - to automatically backup your book
 * If you like using GitHub to manage files and changes, fork the ePubChef project rather than downloading a zip.
+
+***
+
+# Installing on Ubuntu 14
+* the command "python" runs python 2, but the command "python3" will run a pre-installed python3.
+* sudo apt-get install python3-pip
+* sudo pip3 install pystache
+* sudo pip3 install pyyaml
