@@ -7,14 +7,16 @@ The description of the book consists of three parts: A RECIPE injecting text int
 
 The recipe contains meta-data (Author, ISBN, etc.) as well as chapter names, front and back matter. The templates define the look of the book, such as the layout for the start of each chapter. The book text is held in future-proof plain text files.
 
+**Four example use cases met by the ePubChef**
+
 ## Challenge One - the Book Signing
 The author has done a reading in a bookshop and is now signing and selling books. Many purchasers prefer to read on their eReaders, but want a personal message in their book from the author.
 
 ## Challenge Two - the distributor adding value
-An author is selling his/her eBook through multiple distributors (Amazon, Smashwords, Bookbaby, Vook, Barnes & Nobel, ...). Each distributor would want a page of their own as a traditional paper publisher would have.
+An author is selling his/her eBook through multiple distributors (Amazon, Smashwords, Bookbaby, Vook, Barnes & Nobel, ...). Each distributor would want a page of their own in the book as a traditional paper publisher would have.
 
 ## Challenge Three - eBooks need to be future-proof
-My ePub was produced three years ago with software that is no longer supported or obtainable. I don't want to be in this situation again. No problem.
+My ePub was produced three years ago with software that is no longer supported or obtainable. I don't want to be in this situation again.
 
 ## Challenge Four - It should be easy to produce beautiful eBooks
 It is just too difficult to produce a well-formatted eBook from a word processor file.
