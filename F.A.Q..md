@@ -13,4 +13,12 @@ A. There are several tools, all will be based around Amzaon's kindlegen program 
 
 Q. How can I add a section or chapter between ones I already have without renumbering all the files?
 
-A. Usin the suggested file naming scheme your first two chapters would be '010' and '020'. This way you can add up to 9 chapters between them without renumbering. Add chapter with file name '015' which will sit between existing  '010', 020' as your first three chapters. The same practice applies to sections.
+A. Using the suggested file naming scheme your first two chapters would be '010' and '020'. This way you can add up to 9 chapters between them without renumbering. Add chapter with file name '015' which will sit between existing  '010', 020' as your first three chapters. The same practice applies to sections.
+
+***
+
+Q. Can I use MS-Word or another word processor to write my book?
+
+A. You can, but someone will have to un-do any formatting done by such word processors. Such word processors have their own ways of saving things like italics, section headers, etc. An EPUB requires plain text and HTML, the further you diverge from that at the start of a book the more work there will be later on. There are many fantastic text editors such as Notepad++ for windows. Such editors allow you to find and replace across multiple files, spell check, have multiple open windows and many other functions to make efficient work of books.
+
+Saving your in a particular version of a given software package or EPUB version will not give it the longevity of text and HTML.
