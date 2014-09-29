@@ -42,4 +42,4 @@ The Calibre software can migrate an EPUB file to Kindle, PDF, or other formats. 
 ## Creating your own style
 The ePubChef templates as well as the CSS files can be freely modified and saved with your book. Multiple books can be created with one copy of the ePubChef files. These will all take the same style choices. Alternatively, each book can have its own set of ePubChef files and be independent.
 
-Templates for each type of page of a book are in the templates directory. They are standard web HTML pages using the [[http://mustache.github.io/] [Mustache]] template language. To see the full data provided to the templates run in debug mode: _python cook.py demo kindlegen_ and view /debug/augmented...recipe.json.
+Templates for each type of page of a book are in the templates directory. They are standard web HTML pages using  [Mustache templates](http://mustache.github.io/). To see the full data provided to the templates run in debug mode: _python cook.py demo kindlegen_ and view /debug/augmented...recipe.json.
