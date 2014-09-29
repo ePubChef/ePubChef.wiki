@@ -11,7 +11,7 @@ Your empty eBook has now been generated into _epubs/mybook.epub_. Open it with a
 
 ## Personalize the book and add text
 
-* In a text editor open _mybook_raw/mybook_recipe.yaml_. As a minimum, edit the title, author and chapters section. Other details can be updated and added as you go.
+* In a text editor open _mybook_raw/mybook_recipe.yaml_. As a minimum, edit the title, author and chapters sections. Other details can be updated and added as you go.
 * Start with just one or two chapters as your high-level outline.
 * Add text by populating the files in the newly created "mybook_raw" folder. Give the scenes (.txt) files sensible names to help you remember what is in them. 
 
@@ -20,23 +20,24 @@ _010_0010_Introduction.txt
 _020_0010_joe_meets_sally.txt
 _020_0020_joe_and_sally_eat_pizza.txt
 
-By numbering "010", "020",... you to easily add a new chapters such as "015" between them without renumbering.
+By numbering "010", "020",... you to easily add a new chapters such as "015" between them without renumbering. One section per chapter is created by the recipe, but you can add more by creating .txt files. Ensure the first 3 digits match the chapter code. The next 4 digits are used to order scenes in the book.
 
-Repeat <em>python cook.py mybook as often as you wish. The generated book "mybook.epub" is in your ePubChef root folder. The book can be read by any EPUB reader such as Readium or Caliber. Unzipped epub files are in mybook/OEPBS/contents should you wish to examine them.
+Repeat <em>python cook.py mybook as often as you wish. The generated book "mybook.epub" is in your ePubChef root folder. Unzipped epub files are in mybook/OEPBS/contents should you wish to examine them.
 
 ## Images and front/back matter
-The front and back matter sections of the recipe can be altered as you wish. Change the order or sections, add or delete them. Adding a new section will cause the creation of a .txt file in the mybook_raw folder. If you add a new type of page which does not have a template (templates folder) you must copy and existing, similar template, rename it and modify it as you wish.
+The front and back matter sections of the recipe can be altered as you wish. Change the order or sections, add or delete pages. Adding a new page will cause the creation of a .txt file in the mybook_raw folder. If you add a new type of page which does not have a template (templates folder) copy and existing, similar template, rename it and modify it as you wish.
 
 ## Make it Fancy
 * To add drop caps to the start of each chapter, alter the _auto_dropcaps_ setting in the recipe to _True_.
 * Separate chapters into parts. See commented example in the default recipe.
+* EpubChef will automatically tidy up typography such as replacing straight quotes with curly quotes.
 
 ## EPUB Validation
 To validate the EPUB and zip it use a tool such as Pagina (Windows) or similar. 
 You can also install the epubcheck tool in the directory above ePubChef and have it automatically triggered by added a "validate" argument, eg. _python cook.py demo validate_.
 
 ## Kindle (.mobi), and PDF versions
-The Calibre software can migrate an EPUB file to Kindle, PDF, or other formats. Kindle can also be produced more directly with kindlegen or the Kindle Previewer available free Amazon.
+The Calibre software can migrate an EPUB file to Kindle, PDF, or other formats. Kindle can also be produced more directly with kindlegen or the Kindle Previewer available free Amazon. You may trigger kindlegen from ePubChef with the command: _python cook.py demo kindlegen_. Kindlegen must have been installed in the directory above ePubChef.
 
 ## Creating your own style
 The ePubChef templates as well as the CSS files can be freely modified and saved with your book. Multiple books can be created with one copy of the ePubChef files. These will all take the same style choices. Alternatively, each book can have its own set of ePubChef files and be independent.
