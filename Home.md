@@ -9,6 +9,8 @@ EPubChef is an elegant software tool for the efficient crafting of beautiful eBo
 * Portable - ePubChef is open source code, you own it. The code wraps snugly around the words of your book and passed across operating systems, and into the future maintaining the ability to regenerate EPUB should alterations to your words or eBook standards change.
 * Dexterous - The tool can fit workflows where other tools can't reach. Create an eBook with a personal message from the author to the reader. Embed purchase details within links in each eBook copy. Last second EPUB generation at point of sale makes it possible.
 
+EPubChef uses EPUB 3.
+
 EPubChef can be used by authors and technical specialists who can use its flexibility to the full. The specialist  knowledge of EPUB creation is encapsulated software while leaving hooks for those with standard web design skills to enhance each book.
 
 # License
