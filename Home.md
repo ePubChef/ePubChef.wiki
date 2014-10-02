@@ -13,6 +13,8 @@ EPubChef creates EPUB 3.
 
 EPubChef can be used by authors and technical specialists who can use its flexibility to the full. The specialist  knowledge of EPUB creation is encapsulated software while leaving hooks for those with standard web design skills to enhance each book individually.
 
+EPubChef files are plain text and amenable to standard version control and collaboration tools such as Dropbox, GitHub as examples. This opens the door to many collaboration, backups and version control strategies.
+
 # License
 EPubChef is covered by the GNU Public license. The code is yours to alter as you wish and keep with your book forever. A fee is charged for each title made public using ePubChef. See [http://epubchef.com](com) for current pricing.
 
