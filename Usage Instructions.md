@@ -35,14 +35,14 @@ The front and back matter sections of the recipe can be altered as you wish. Cha
 * Separate chapters into parts. See commented example in the default recipe.
 * EpubChef will automatically tidy up typography such as replacing straight quotes with curly quotes.
 
+## Creating your own style
+The ePubChef templates as well as the CSS files can be freely modified and saved with your book. Multiple books can be created with one copy of the ePubChef files. These will all take the same style choices. Alternatively, each book can have its own set of ePubChef files and be independent.
+
+Templates for each type of page of a book are in the templates directory. They are standard web HTML pages using  [Mustache templates](http://mustache.github.io/). To see the full data provided to the templates run in debug mode: _python cook.py demo kindlegen_ and view /debug/augmented...recipe.json.
+
 ## EPUB Validation
 To validate the EPUB and zip it use a tool such as Pagina (Windows) or similar. 
 You can also install the epubcheck tool in the directory above ePubChef and have it automatically triggered by added a "validate" argument, eg. _python cook.py demo validate_.
 
 ## Kindle (.mobi), and PDF versions
 The Calibre software can migrate an EPUB file to Kindle, PDF, or other formats. Kindle can also be produced more directly with kindlegen or the Kindle Previewer available free Amazon. You may trigger kindlegen from ePubChef with the command: _python cook.py demo kindlegen_. Kindlegen must have been installed in the directory above ePubChef.
-
-## Creating your own style
-The ePubChef templates as well as the CSS files can be freely modified and saved with your book. Multiple books can be created with one copy of the ePubChef files. These will all take the same style choices. Alternatively, each book can have its own set of ePubChef files and be independent.
-
-Templates for each type of page of a book are in the templates directory. They are standard web HTML pages using  [Mustache templates](http://mustache.github.io/). To see the full data provided to the templates run in debug mode: _python cook.py demo kindlegen_ and view /debug/augmented...recipe.json.
