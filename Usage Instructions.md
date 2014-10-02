@@ -13,16 +13,17 @@ Your empty eBook has now been generated into _epubs/mybook.epub_. Open it with a
 
 * In a text editor open _mybook_raw/mybook_recipe.yaml_. As a minimum, edit the title, author and chapters sections. Other details can be updated and added as you go.
 * Start with just one or two chapters as your high-level outline.
-* Add text by populating the files in the newly created "mybook_raw" folder. Give the scenes (.txt) files sensible names to help you remember what is in them. 
+* Three empty scene files have been created for you in the newly created "mybook_raw" folder. These were created from the default recipe. Give the files sensible names to help you remember what is in them. 
 
-Example file names (first digits are the chapter, the second set are scene number):
+Example file names -  first digits are the chapter, the second set are scene number. Follow the numbers with any text you like to remind you what is in the scene or chapter.
+
 _010_0010_Introduction.txt
 _020_0010_joe_meets_sally.txt
 _020_0020_joe_and_sally_eat_pizza.txt
 
 By numbering "010", "020",... you to easily add a new chapters such as "015" between them without renumbering. One section per chapter is created by the recipe, but you can add more by creating .txt files. Ensure the first 3 digits match the chapter code. The next 4 digits are used to order scenes in the book.
 
-Repeat <em>python cook.py mybook as often as you wish. The generated book "mybook.epub" is in your ePubChef root folder. Unzipped epub files are in mybook/OEPBS/contents should you wish to examine them.
+Repeat <em>python cook.py mybook</em> as often as you wish. The generated book "mybook.epub" is in your ePubChef root folder. Unzipped EPUB files are in mybook/OEPBS/contents should you wish to examine them.
 
 ## Images and front/back matter
 The front and back matter sections of the recipe can be altered as you wish. Change the order or sections, add or delete pages. Adding a new page will cause the creation of a .txt file in the mybook_raw folder. If you add a new type of page which does not have a template (templates folder) copy and existing, similar template, rename it and modify it as you wish.
