@@ -1,10 +1,26 @@
 # EPubChef Installation
 
+## Windows
 * Install <a href="https://www.python.org/">Python 3</a> on your computer
 * Set the path to python in your system's environment variables, test by typing "python" from a command line
 * from a command line enter: "pip install pystache" and "pip install pyyaml"
 * Get a copy of the ePubChef files from [ePubChef source files](https://github.com/ePubChef/ePubChef) using the button "Download Zip"
 * extract the zip into a convenient place on your PC, perhaps in a dropbox folder for automatic backups.
+
+## Linux (Ubuntu 14.x)
+* the command "python" runs python 2, but the command "python3" will run a pre-installed python3.
+* sudo apt-get install python3-pip
+* sudo pip3 install pystache
+* sudo pip3 install pyyaml
+* (git was already installed)
+* sudo git clone https://github.com/johnecobo/ePubChef.git
+* run with "python3 cook.py demo"
+
+## iOS Mac
+
+to be completed...
+
+***
 
 A hosted version is being considered for those who do not wish to install locally. Installers for windows, iOS and Linux could be created.
 
@@ -17,14 +33,3 @@ A hosted version is being considered for those who do not wish to install locall
 * Epubcheck from https://github.com/idpf/epubcheck
 * Dropbox - to automatically backup your book
 * If you like using GitHub to manage files and changes, fork the ePubChef project rather than downloading a zip.
-
-***
-
-# Installing on Ubuntu 14
-* the command "python" runs python 2, but the command "python3" will run a pre-installed python3.
-* sudo apt-get install python3-pip
-* sudo pip3 install pystache
-* sudo pip3 install pyyaml
-* (git was already installed)
-* sudo git clone https://github.com/johnecobo/ePubChef.git
-* run with "python3 cook.py demo"
