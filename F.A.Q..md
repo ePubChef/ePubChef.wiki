@@ -22,3 +22,13 @@ Q. Can I use MS-Word or another word processor to write my book?
 A. You can, but someone will have to un-do any formatting done by such word processors. Such word processors have their own ways of saving things like italics, section headers, etc. An EPUB requires plain text and HTML, the further you diverge from that at the start of a book the more work there will be later on. There are many fantastic text editors such as Notepad++ for windows. Such editors allow you to find and replace across multiple files, spell check, have multiple open windows and many other functions to make efficient work of books.
 
 Saving your in a particular version of a given software package or EPUB version will not give it the longevity of text and HTML.
+
+***
+
+Q. Sometimes when I run python cook.py I get an error about a directory not being empty, but it is.
+
+A. Sometimes an operating system does not actually delete the previously generated files as fast as it says it did. Simply run cook.py again.
+
+Q. Why do I have to use a command line? Can ePubChef have a pretty interface?
+
+A. It could have a pretty interface and perhaps a future cloud version will be operated through a web application, but to be portable across operating systems and be most likely to still run 10 years from now simple it best.
