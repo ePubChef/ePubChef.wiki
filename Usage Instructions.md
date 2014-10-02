@@ -28,10 +28,10 @@ Repeat <em>python cook.py mybook</em> as often as you wish. The generated book "
 There is a <em>demo</em> book with examples which you can alter and re-generate if you wish.
 
 ## Images and front/back matter
-The front and back matter sections of the recipe can be altered as you wish. Change the order or sections, add or delete pages. Adding a new page will cause the creation of a .txt file in the mybook_raw folder. If you add a new type of page which does not have a template (templates folder) copy and existing, similar template, rename it and modify it as you wish.
+The front and back matter sections of the recipe can be altered as you wish. Change the order or sections, add or delete pages. Adding a new page will cause the creation of a .txt file in the mybook_raw folder. If you add a new type of page which does not have a template (templates folder) an empty template will be created for you.
 
 ## Make it Fancy
-* To add drop caps to the start of each chapter, alter the _auto_dropcaps_ setting in the recipe to _True_.
+* To add drop caps to the start of each chapter, alter the <em>auto_dropcaps</em> setting in the recipe to _True_.
 * Separate chapters into parts. See commented example in the default recipe.
 * EpubChef will automatically tidy up typography such as replacing straight quotes with curly quotes.
 
