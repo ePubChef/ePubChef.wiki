@@ -3,7 +3,7 @@
 ## Windows
 * Install <a href="https://www.python.org/">Python 3</a> on your computer
 * Set the path to python in your system's environment variables, test by typing "python" from a command line
-* from a command line enter: "pip install pystache" and "pip install pyyaml"
+* from a command line enter: "pip install pystache", "pip install markdown" and "pip install pyyaml"
 * Get a copy of the ePubChef files from [ePubChef source files](https://github.com/ePubChef/ePubChef) using the button "Download Zip"
 * extract the zip into a convenient place on your PC, perhaps in a dropbox folder for automatic backups.
 
@@ -11,6 +11,7 @@
 * the command "python" runs python 2, but the command "python3" will run a pre-installed python3.
 * sudo apt-get install python3-pip
 * sudo pip3 install pystache
+* sudo pip3 install markdown
 * sudo pip3 install pyyaml
 * (git was already installed)
 * sudo git clone https://github.com/johnecobo/ePubChef.git
