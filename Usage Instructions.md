@@ -25,7 +25,9 @@ By numbering "010", "020",... you to easily add a new chapters such as "015" bet
 
 Repeat <em>python cook.py mybook</em> as often as you wish. The generated book "mybook.epub" is in your ePubChef's /epubs folder. Unzipped EPUB files are in mybook/OEPBS/contents should you wish to examine them.
 
-There is a <em>demo</em> book with examples which you can alter and re-generate if you wish.
+Book text files may contain markup or HTML to produce lists, tables, links and other features.
+
+There is a <em>demo</em> book with examples which you can alter and re-generate if you wish. It contains examples of most ePubChef features.
 
 ## Images and front/back matter
 The front and back matter sections of the recipe can be altered as you wish. Change the order or sections, add or delete pages. Adding a new page will cause the creation of a .txt file in the mybook_raw folder. If you add a new type of page which does not have a template (templates folder) an empty template will be created for you.
