@@ -3,6 +3,8 @@ Q. How do I deal with special characters like umlauts?
 
 A. Ensure your text editor is set to "encode in utf-8 (without BOM)." Special characters should flow through the system fine. You may also use HTML character codes as per http://webdesign.about.com/library/bl_htmlcodes.htm in your raw text files.
 
+If you copy text from a word processor, web page, or another source it can include non-standard (utf-8) characters. Be sure to set your text editor to utf-8 without BOM before pasting.
+
 ***
 
 Q. How do I create an Amazon Kindle book?
