@@ -5,6 +5,8 @@ A. Ensure your text editor is set to "encode in utf-8 (without BOM)." Special ch
 
 If you copy text from a word processor, web page, or another source it can include non-standard (utf-8) characters. Be sure to set your text editor to utf-8 without BOM before pasting.
 
+Note that templates {{words}} will automatically attempt to deal with some characters such as "&". In most cases the ePbubChef will have already dealt with these. Use triple brackets to turn off the template functionality, eg. {{{words}}}.
+
 ***
 
 Q. How do I create an Amazon Kindle book?
