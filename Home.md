@@ -1,6 +1,6 @@
 Welcome to the ePubChef wiki
 # What is the ePubChef?
-EPubChef is an open source software tool for the efficient crafting of beautiful eBooks.
+EPubChef is an open source software tool for the efficient crafting of beautiful eBooks.  A small fee is charged for each title made public using ePubChef.
 
 ## Efficient, flexible, portable, dexterous. Choose any four.
 
