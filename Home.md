@@ -23,3 +23,6 @@ EPubChef is not free to use, a small fee will be charged for each title made pub
 # Project Status (Oct. 2014)
 Private beta trial. Project contributors and trial users are very welcome.
 Contact info@epubchef.org
+
+# Discuss
+Visit [https://groups.google.com/forum/#!forum/epubchef](ePubChef on Google Groups).
