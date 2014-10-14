@@ -25,4 +25,4 @@ Private beta trial. Project contributors and trial users are very welcome.
 Contact info@epubchef.org
 
 # Discuss
-Visit [https://groups.google.com/forum/#!forum/epubchef](ePubChef on Google Groups).
+Visit [ePubChef on Google Groups](https://groups.google.com/forum/#!forum/epubchef).
