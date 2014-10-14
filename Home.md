@@ -18,11 +18,11 @@ EPubChef files are plain text and amenable to standard version control and colla
 # License
 EPubChef is covered by the GNU Public license. The code is yours to alter as you wish and keep with your book forever. 
 
-EPubChef is not free to use, a small fee will be charged for each title made public. See [http://epubchef.com](com) for current pricing.
+EPubChef is not free to use, a small fee will be charged for each title made public. See [http://epubchef.com](http://epubchef.com) for current pricing.
 
 # Project Status (Oct. 2014)
 Private beta trial. Project contributors and trial users are very welcome.
 Contact info@epubchef.org
 
 # Web Sites
-[http://epubchef.org](org), [http://epubchef.com](com)
+[http://epubchef.org](http://epubchef.org), [http://epubchef.com](http://epubchef.com)
