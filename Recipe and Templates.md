@@ -5,9 +5,9 @@ Note the .yaml file extension. "YAML is a human-friendly data serialization stan
 
 Some examples:
 
-     `title: Edge of the Seat`
+     title: Edge of the Seat
 
-     `author: Fred Smith`
+     author: Fred Smith
 
 These are simple enough. Recipe data items are used in an ePubChef template like this:
       {{title}} was written by {{author}}.
