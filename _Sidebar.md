@@ -5,8 +5,8 @@ Overview
 
 Getting Started
 * [Installation](Installation)
-* [Recipe and Templates](Recipe and Templates)
 * [Usage Instructions](Usage Instructions)
+* [Recipe and Templates](Recipe and Templates)
 * [Advanced Usage](Advanced Usage)
 * [F.A.Q.](F.A.Q.)
 
