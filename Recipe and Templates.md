@@ -53,3 +53,7 @@ The chapter template includes  these lines:
 
      <h1>Chapter {{nbr}}<br/>{{{name}}}</h1>
     {{#photo}}<img class="displayed" src="../images/{{photo}}" height="100" alt="{{photo}}" /><br/>{{/photo}}
+
+As before, if data items are present in the recipe, they will be placed in the output by the template. In this case, the "intro" and/or the "photo" will be produced.
+
+EpubChef is very flexible, just add data to the recipe and call it in a template. Note the {{nbr}} which has been created automatically by the ePubChef and is the chapter number.
