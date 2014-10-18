@@ -44,5 +44,12 @@ The recipe section for a chapter might look like this:
              name: In the Beginning
              intro: When time began...
           -  code: '020'
+             name: In the Middle
+             photo: jazz_frog.jpg
 
-There 
+Here we have two levels of data. There are many chapters, each with a "code", "name", other data. As before, the data is flexible. One chapter has an "intro" while another has a "photo". 
+
+The chapter template includes  these lines:
+
+     <h1>Chapter {{nbr}}<br/>{{{name}}}</h1>
+    {{#photo}}<img class="displayed" src="../images/{{photo}}" height="100" alt="{{photo}}" /><br/>{{/photo}}
