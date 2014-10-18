@@ -4,8 +4,8 @@ The innocent text file "abook_recipe.yaml" is much more powerful than it looks. 
 Note the .yaml file extension. "YAML is a human-friendly data serialization standard for all programming languages." Sound scary, well you are closer to writing code with the recipe than you may think. The recipe file is read directly by the Python code and directly creates Python variables used by the ePubChef code and templates.
 
 Some examples:
-     title: Edge of the Seat
-     author: Fred Smith
+     `title: Edge of the Seat`
+     `author: Fred Smith`
 
 These are simple enough. Recipe data items are used in an ePubChef template like this:
       {{title}} was written by {{author}}.
