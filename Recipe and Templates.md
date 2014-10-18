@@ -40,17 +40,9 @@ EPubChef and thousands of web sites use Mustache templates.
 The recipe section for a chapter might look like this:
 
      chapters:
-
           -  code: '010'
-
-        name: In the Beginning
-
-        intro: When time began...
-
-     -  code: '020'
-
-        name: In the Middle
-
-        intro: Time went on and on...
+             name: In the Beginning
+             intro: When time began...
+          -  code: '020'
 
 There 
