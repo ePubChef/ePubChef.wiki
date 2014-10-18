@@ -1,2 +1,0 @@
-# The ePubChef Recipe
-This innocent looking text file abook_receip.yaml is an extremely powerful thing. It may look like just some meta-data about the book, author name, ISBN number and such which could be submitted from a form. That is not the case, it is much more flexible than a form. 
