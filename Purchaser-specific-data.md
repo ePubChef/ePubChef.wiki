@@ -25,3 +25,18 @@ Such data can be used in a template the same way data from the main recipe, for 
 We will soon be demonstrating adding the point of sale data via an HTTP POST request to the ePubChef as might happen in a sales environment.
 
 ## Example data flow
+Actors:
+1. Purchaser - eg. Fred Smith
+2. Seller - eg. jcbooks.com, an online eBook seller
+3. eBook Supplier - eg. chef.com, a server running ePubChef, could be part of jcbooks.com or not
+4. Reader - eg. Fred Smith
+
+Flow:
+1. Fred Smith decides to purchase the eBook "Heads and Tails" from jcbooks.com.
+2. Fred enters his payment details, email address, and name to jcbooks.com
+3. jcbooks.com accepts payment, creates a transaction id frt553tge3ss6 in their sales database.
+4. jcbooks.com sends an eBook request to the eBook Supplier. The request contains some of Fred's details
+5. The eBook Supplier generates an EPUB eBook (possibly a .mobi and pdf too) containing Fred's details.
+6. Fred reads the book.
+
+Details:
