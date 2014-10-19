@@ -8,6 +8,7 @@ Getting Started
 * [Usage Instructions](Usage Instructions)
 * [Recipe and Templates](Recipe and Templates)
 * [Advanced Usage](Advanced Usage)
+* [Purchaser specific data](Purchaser specific data)
 * [F.A.Q.](F.A.Q.)
 
 Technical
