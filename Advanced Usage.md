@@ -1,7 +1,7 @@
 # Advanced Usage
 
 ## Templates
-Alter existing templates or add new ones in the templates folder.  Alter and change the recipe. Items in the recipe are available for use by templates.
+You may alter existing templates or add new ones in the templates folder. If you create a new template, add its name in the front or back matter section of the book's recipe file. All recipe data items are available for use in all templates.
 
 ## Insert reader or purchaser specific data into the eBook
 Additional point of sale recipe data can be provided on a per reader/purchaser basis. The seller should provide data in a mybook_raw/mybook_pos_recipe.yaml file which will be included in book generation. An example might be:
