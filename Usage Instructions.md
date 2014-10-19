@@ -5,9 +5,11 @@ First, see the [Installation](Installation) page if you haven't already.
 ## Creating an eBook Shell
 To create a book titled: "My Book":
 
-* Open a command prompt and move to the directory containing ePubChef files and type: _python cook.py mybook_, hit enter.
+* Open a command prompt and move to the directory containing ePubChef files and type: 
 
-Your empty eBook has now been generated into _epubs/mybook.epub_. Open it with an EPUB reader of your choice.
+     python cook.py mybook
+
+Your empty eBook has now been generated into _epubs/mybook.epub_. Open it with an EPUB reader of your choice (eg. Adobe Digital Editions or Firefox epubreader plugin).
 
 ## Personalize the book and add text
 
@@ -24,6 +26,8 @@ _020_0020_joe_and_sally_eat_pizza.txt
 By numbering "010", "020",... you to easily add a new chapters such as "015" between them without renumbering. One section per chapter is created by the recipe, but you can add more by creating .txt files. Ensure the first 3 digits match the chapter code. The next 4 digits are used to order scenes in the book.
 
 Repeat <em>python cook.py mybook</em> as often as you wish. The generated book "mybook.epub" is in your ePubChef's /epubs folder. Unzipped EPUB files are in mybook/OEPBS/contents should you wish to examine them.
+
+     Tip: to repeat the previous command, use the up arrow in your command line - saves retyping.
 
 Book text files may contain markup or HTML to produce lists, tables, links and other features.
 
