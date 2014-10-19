@@ -5,7 +5,7 @@ First, see the [Installation](Installation) page if you haven't already.
 ## Creating an eBook Shell
 To create a book titled: "My Book":
 
-* Open a command prompt and move to the directory containing ePubChef files and type: 
+Open a command prompt and move to the directory containing ePubChef files and type: 
 
      python cook.py mybook
 
