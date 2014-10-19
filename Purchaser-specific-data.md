@@ -26,12 +26,14 @@ We will soon be demonstrating adding the point of sale data via an HTTP POST req
 
 ## Example data flow
 Actors:
+
 1. Purchaser - eg. Fred Smith
 2. Seller - eg. jcbooks.com, an online eBook seller
 3. eBookSupplier.com - eg. a server running ePubChef, could be part of jcbooks.com or not, they receive requests for a particular book and return an EPUB.
 4. Reader - eg. Fred Smith
 
 Flow:
+
 1. Fred Smith decides to purchase the eBook "Heads and Tails" from jcbooks.com.
 2. Fred enters his payment details, email address, and name to jcbooks.com
 3. jcbooks.com accepts payment, creates a transaction id frt553tge3ss6 in their sales database.
@@ -40,6 +42,7 @@ Flow:
 6. Fred reads the book.
 
 Details:
+
 1. The book "Heads and Tails" is constructed with templates which use point of sale data (as described above)
 2. If point of sale data is not present for eBpubChef generation those point of sale sections in the generated book will be empty.
 3. jcbooks.com could send an HTTP request to eBookSupplier.com with the point of sale data in the request body.
