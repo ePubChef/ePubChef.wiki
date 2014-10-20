@@ -16,7 +16,7 @@ EPubChef can be used by authors and technical specialists who can use its flexib
 EPubChef files are plain text and amenable to standard version control and collaboration tools such as Dropbox, GitHub as examples. This opens the door to many collaboration, backups and version control strategies.
 
 # License
-EPubChef is covered by the GNU Public license. The code is yours to alter as you wish and keep with your book forever. 
+EPubChef is covered by the GNU Public license. The code is yours to alter as you wish and keep with your book forever. EPubChef is provided by Caxton ePress Ltd.
 
 EPubChef is not free to use, a small fee will be charged for each title made public. See [http://epubchef.com](http://epubchef.com) for current pricing.
 
