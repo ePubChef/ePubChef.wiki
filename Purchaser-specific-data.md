@@ -22,7 +22,7 @@ Such data can be used in a template the same way data from the main recipe, for 
      <hr/>
     {{/point_of_sale}}
 
-We will soon be demonstrating adding the point of sale data via an HTTP POST request to the ePubChef as might happen in a sales environment.
+Data can be used as social DRM. We will soon be demonstrating adding the point of sale data via an HTTP POST request to the ePubChef as might happen in a sales environment.
 
 ## Example data flow
 Actors:
