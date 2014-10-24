@@ -42,10 +42,7 @@ A. It could have a pretty interface and perhaps a future cloud version will be o
 Q. Can I use version control tools such as GitHub when working with the ePubChef?
 
 A. Yes, install the GitHub client for your OS, or use a command line. 
-* At the GitHub web-site create a new repository, "mybook"
-* At the GitHub web-site click "clone in desktop"
-* from ePubChef github site click "download zip".
-* unzip ePubChef contents into "mybook"
-* commit and publish "mybook"
-
-Open a git shell and move to an empty directory. Take a copy of the ePubChef with command: git clone https://github.com/ePubChef/ePubChef.git mybook.
+* from ePubChef github site click "download zip"
+* unzip into mybook folder
+* if using the github applicaiton, create repo adding the mybook folder
+* commit and publish to github
