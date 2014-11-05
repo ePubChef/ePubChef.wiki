@@ -38,13 +38,17 @@ The front and back matter sections of the recipe can be altered as you wish. Cha
 
 ## Make it Fancy
 * To add drop caps to the start of each chapter, alter the <em>auto_dropcaps</em> setting in the recipe to _True_.
-* Separate chapters into parts. See commented example in the default recipe.
+* Multi-level Table of Contents, see below.
 * EpubChef will automatically tidy up typography such as replacing straight quotes with curly quotes.
 
 ## Creating your own style
 The ePubChef templates as well as the CSS files can be freely modified and saved with your book. Multiple books can be created with one copy of the ePubChef files. These will all take the same style choices. Alternatively, each book can have its own set of ePubChef files and be independent.
 
 Templates for each type of page of a book are in the templates directory. They are standard web HTML pages using  [Mustache templates](http://mustache.github.io/). To see the full data provided to the templates run in debug mode: _python cook.py demo kindlegen_ and view /debug/augmented...recipe.json.
+
+## Multi-level Table of Contents
+Separate chapters into parts and create a two level table of contents using the recipe. Refer to the commented example lines in the in the default recipe. There are two things to do. First define your parts with part_name values, second set a start_parts item in the chapter where you wish to start the part. Match the start_parts value with the associated part_name value. 
+
 
 ## EPUB Validation
 To validate the EPUB and zip it use a tool such as Pagina (Windows) or similar. 
