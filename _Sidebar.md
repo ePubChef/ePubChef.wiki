@@ -18,3 +18,4 @@ Technical
 Blog
 * [eBook Compatibility](eBook Reader Compatibility)
 * [An Alternative Description of ePubChef](An Alternative Description of ePubChef)
+* [Use GitHub](Use GitHub)
