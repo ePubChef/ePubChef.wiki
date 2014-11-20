@@ -20,9 +20,12 @@ EPubChef is covered by the GNU Public license. The code is yours to alter as you
 
 EPubChef is not free to use, a small fee will be charged for each title made public. See [http://epubchef.com](http://epubchef.com) for current pricing.
 
-# Project Status (Oct. 2014)
+# Project Status (Nov. 2014)
 Private beta trial. Project contributors and trial users are very welcome.
 Contact info@epubchef.org
+
+# Roadmap
+The core product has proven to be both stable and effective. Development is now focused on an adapter for MS-Word documents and a cloud hosted offering with integration to DropBox and GitHub.
 
 # Discuss
 Visit [ePubChef on Google Groups](https://groups.google.com/forum/#!forum/epubchef).
