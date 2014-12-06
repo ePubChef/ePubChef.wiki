@@ -13,7 +13,7 @@ EPubChef creates EPUB 3.
 
 EPubChef can be used by authors and technical specialists who can use its flexibility to the full. The specialist  knowledge of EPUB creation is encapsulated software while leaving hooks for those with standard web design skills to enhance each book individually.
 
-EPubChef files are plain text and amenable to standard version control and collaboration tools such as Dropbox, GitHub as examples. The tool is for those with a modicum of web development skills, or are willing to learn a little.
+EPubChef files are plain text and amenable to standard version control and collaboration tools such as Dropbox and GitHub. The tool is for those with a modicum of web development skills, or are willing to learn a little.
 
 # License
 EPubChef is covered by the GNU Public license. The code is yours to alter as you wish and keep with your book forever. EPubChef is provided by Caxton ePress Ltd.
