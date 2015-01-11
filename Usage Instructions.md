@@ -20,7 +20,9 @@ Your empty eBook has now been generated into _epubs/mybook.epub_. Open it with a
 Example file names -  first digits are the chapter, the second set are scene number. Follow the numbers with any text you like to remind you what is in the scene or chapter.
 
 _010_0010_Introduction.txt
+
 _020_0010_joe_meets_sally.txt
+
 _020_0020_joe_and_sally_eat_pizza.txt
 
 By numbering "010", "020",... you to easily add a new chapters such as "015" between them without renumbering. One section per chapter is created by the recipe, but you can add more by creating .txt files. Ensure the first 3 digits match the chapter code. The next 4 digits are used to order scenes in the book.
