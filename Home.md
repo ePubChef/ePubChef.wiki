@@ -18,14 +18,7 @@ EPubChef files are plain text and amenable to standard version control and colla
 # License
 EPubChef is covered by the GNU Public license. The code is yours to alter as you wish and keep with your book forever. EPubChef is provided by Caxton ePress Ltd.
 
-EPubChef is not free to use, a small fee will be charged for each title made public. See [http://epubchef.com](http://epubchef.com) for current pricing.
-
-# Project Status (Jan. 2015)
-Private beta trial. Project contributors and trial users are very welcome.
-Contact info@epubchef.org
-
-# Roadmap
-The core product has proven to be both stable and effective. Development is now focused on an adapter for MS-Word documents and a cloud hosted offering with integration to DropBox and GitHub.
+EPubChef is not free to use, a small fee will be charged for each title made public. See [http://cobobook.com](http://cobobook.com) for current pricing.
 
 # Discuss
 Visit [ePubChef on Google Groups](https://groups.google.com/forum/#!forum/epubchef).
