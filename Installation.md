@@ -1,5 +1,7 @@
 # EPubChef Installation
 
+EPubChef can be installed locally or run remotely by a service agency, refer to http://cobobook.com.
+ 
 ## Windows
 * Install <a href="https://www.python.org/">Python 3</a> on your computer
 * Set the path to python in your system's environment variables, test by typing "python" from a command line

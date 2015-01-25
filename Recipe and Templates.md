@@ -1,6 +1,6 @@
-The innocent text file "abook_recipe.yaml" is much more powerful than it looks. At first glance the recipe appears to be meta-data about the book, author name, ISBN number and such. You might think this date is easier submitted via a form. That is not the case; the recipe is much more flexible than a form.
+The innocent text file "abook_recipe.txt" is much more powerful than it looks. At first glance the recipe appears to be meta-data about the book, author name, ISBN number and such. You might think this date is easier submitted via a form. That is not the case; the recipe is much more flexible than a form.
 
-Note the .yaml file extension. "YAML is a human-friendly data serialization standard for all programming languages." Sound scary, well you are closer to writing code with the recipe than you may think. The recipe file is read directly by the Python code and directly creates Python variables used by the ePubChef code and templates.
+The recipe file is read directly by the Python code and directly creates Python variables used by the ePubChef code and templates.
 
 Some examples:
 

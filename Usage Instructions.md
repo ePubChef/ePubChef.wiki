@@ -13,7 +13,7 @@ Your empty eBook has now been generated into _epubs/mybook.epub_. Open it with a
 
 ## Personalize the book and add text
 
-* In a text editor open _mybook_raw/mybook_recipe.yaml_. As a minimum, edit the title, author and chapters sections. Other details can be updated and added as you go.
+* In a text editor open _mybook_raw/mybook_recipe.txt_. As a minimum, edit the title, author and chapters sections. Other details can be updated and added as you go.
 * Start with just one or two chapters as your high-level outline.
 * Three empty scene files have been created for you in the newly created "mybook_raw" folder. These were created from the default recipe. Give the files sensible names to help you remember what is in them. 
 
