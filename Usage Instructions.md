@@ -16,6 +16,7 @@ Your empty eBook has now been generated into _epubs/mybook.epub_. Open it with a
 * In a text editor open _mybook_raw/mybook_recipe.txt_. As a minimum, edit the title, author and chapters sections. Other details can be updated and added as you go.
 * Start with just one or two chapters as your high-level outline.
 * Three empty scene files have been created for you in the newly created "mybook_raw" folder. These were created from the default recipe. Give the files sensible names to help you remember what is in them. 
+* Replace mybook_raw/images/cover_image.jpg with your cover. Suggested size is 2mb and width to height ratio of 1:1.5
 
 Example file names -  first digits are the chapter, the second set are scene number. Follow the numbers with any text you like to remind you what is in the scene or chapter.
 
