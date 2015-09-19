@@ -35,7 +35,7 @@ A. Sometimes an operating system does not actually delete the previously generat
 
 Q. Why do I have to use a command line? Can ePubChef have a pretty interface?
 
-A. It could have a pretty interface and perhaps a future cloud version will be operated through a web application, but to be portable across operating systems and be most likely to still run 10 years from now simple it best.
+A. It could have a pretty interface and the cloud version operated through a web application does, but to be portable across operating systems and be most likely to still run 10 years from now simple it best.
 
 ***
 
