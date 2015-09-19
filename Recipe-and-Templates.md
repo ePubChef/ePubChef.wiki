@@ -1,4 +1,4 @@
-The innocent text file "abook_recipe.txt" is much more powerful than it looks. At first glance the recipe appears to be meta-data about the book, author name, ISBN number and such. You might think this date is easier submitted via a form. That is not the case; the recipe is much more flexible than a form.
+The innocent text file "abook_recipe.txt" is much more powerful than it looks. At first glance the recipe appears to be meta-data about the book, author name, ISBN number and such. You might think this data is easier submitted via a form. That is not the case; the recipe is much more flexible than a form.
 
 The recipe file is read directly by the Python code and directly creates Python variables used by the ePubChef code and templates.
 
