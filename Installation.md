@@ -13,8 +13,7 @@ EPubChef can be installed locally or run remotely by a service agency, refer to 
 * the command "python" runs python 2, but the command "python3" will run a pre-installed python3.
 * sudo apt-get install python3-pip
 * sudo pip3 install pystache markdown pyyaml
-* (git was already installed)
-* sudo git clone https://github.com/ePubChef/ePubChef.git
+* Get a copy of the ePubChef files from [ePubChef source files](https://github.com/ePubChef/ePubChef) using the button "Download Zip"
 * test install by creating the demo book: python3 cook.py demo
 
 ## iOS Mac
